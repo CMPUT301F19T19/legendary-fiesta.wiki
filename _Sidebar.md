@@ -1,0 +1,11 @@
+[Home](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Home)
+
+[Client Questions](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Client-Questions)
+
+[Glossary](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Glossary)
+
+[Resources](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Resources)
+
+[Standards](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Standards)
+#### Meeting Notes
+ * [03/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/MeetingNotes:-03-10)
