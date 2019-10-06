@@ -1,5 +1,3 @@
-# Client Questions
-
 General:
 
 - What emotional states are possible? (Competitors have Happy, Sad, Neutral, Excited, Afraid, Lonely, Depressed, Tired, Romantic, Add your own, number scale)
