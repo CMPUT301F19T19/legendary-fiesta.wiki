@@ -40,3 +40,6 @@ UI questions:
 
 - Does the client want to have a profile picture?
 >Up to you guys but it's a nice-to-have feature
+
+- Does the client want to have one or two seperate maps for personal and friends' (mood following) mood events?
+>Two (said Ken)
