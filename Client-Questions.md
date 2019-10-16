@@ -42,4 +42,4 @@ UI questions:
 >Up to you guys but it's a nice-to-have feature
 
 - Does the client want to have one or two seperate maps for personal and friends' (mood following) mood events?
->Two (said Ken)
+>Two, I'd prefer the map(s) such that they can be centered/scaled differently and compared between my locations and my friends' locations. (Ken)
