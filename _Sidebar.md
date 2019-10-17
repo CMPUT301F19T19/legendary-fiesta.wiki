@@ -8,6 +8,8 @@
 
 [Standards](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Standards)
 
+[UML](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/UML)
+
 [Optional Features](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Optional-Features)
 #### Meeting Notes
  * [03/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/MeetingNotes:-03-10)
