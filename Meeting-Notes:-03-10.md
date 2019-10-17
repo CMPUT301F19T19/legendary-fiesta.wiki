@@ -1,6 +1,7 @@
 _Meeting Notes for Today:_
 
 **Project Manager:** Tom
+
 **UI/UX:** Lefan and Than
 
 - Are we allowed to use external libraries?
