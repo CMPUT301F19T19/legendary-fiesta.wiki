@@ -17,7 +17,7 @@ Following
 > The ability to see someone else's most recent mood events.
 
 Follower
-> A user following the user's recent mood events.
+> A user following the another user's recent mood events.
 
 Friends
 > Any participant being followed by the application's user.
