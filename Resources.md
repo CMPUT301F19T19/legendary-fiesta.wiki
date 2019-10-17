@@ -12,4 +12,4 @@ Tech Stack Tutorials and Docs:
 - https://firebase.google.com/docs/firestore (Firestore Docs)
 - https://developers.google.com/maps/documentation/android-sdk/intro (Google Maps SDK docs)
 
-StackOverFlow Links:
+StackOverflow Links:
