@@ -1,7 +1,7 @@
-Meeting Notes for Today:
+_Meeting Notes for Today:_
 
-*Project Manager:* Tom
-*UI/UX:* Lefan and Than
+**Project Manager:** Tom
+**UI/UX:** Lefan and Than
 
 - Are we allowed to use external libraries?
 
@@ -22,7 +22,7 @@ Meeting Notes for Today:
 
 - Zixhing is doing initial project setup.
 
-*Next Week:*
+**Next Week:**
 - Assign Story Points
 - Assign initial tasks
 - Storyboard UI
