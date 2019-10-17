@@ -10,9 +10,6 @@ Mood Event
 Mood State
 > A possible mood that the user is currently feeling (e.g. happy, sad, angry, etc.)
 
-Emotional State
-> (something).
-
 Following
 > The ability to see someone else's most recent mood events.
 
