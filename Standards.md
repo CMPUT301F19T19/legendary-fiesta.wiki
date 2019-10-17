@@ -1,37 +1,40 @@
+# Coding Standards
+
 These are the standards we want to stick to for development.
 
-Number of spaces = 4
-
-Pull Requests:
+** Pull Requests:
 - Never Commit directly to Master, unless doing documentation
 - Don't merge your own pull requests
 - Ping the slack whenever you put out a pull request
 
-Slack:
+** Slack:
 - Check it regularly and respond often
 
-Commits:
+** Commits:
 - Make the commit messages meaningfull
 - Commit often
 
-Boards:
+** Boards:
 - Keep boards up to date
 
-Commenting:
+** Commenting:
 - Use javadoc style
 
-UI:
+** UI:
 - Android x
 - Material UI
 
-Approving Pull Requests:
+** Approving Pull Requests:
 - Merge other's pull requests early and often
 - Comments on small nitpick stuff are usually not important
 - Keep comments constructive
 - Make sure you read the code, that it compiles, and that you have actually tested the app with the new code before you approve it
 
-Tests:
+** Tests:
 - Please write tests for your code
 - Pull requests should contain tests for code that they add
 - 75% test coverage should be the minimum goal
 - Manually test the app in addition to written tests, particularly to ensure the UI is not wonky
+
+** Others:
+- Number of spaces = 4
