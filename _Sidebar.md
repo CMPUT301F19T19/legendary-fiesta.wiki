@@ -7,5 +7,8 @@
 [Resources](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Resources)
 
 [Standards](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Standards)
+
+[Optional Features](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Optional-Features)
 #### Meeting Notes
  * [03/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/MeetingNotes:-03-10)
+ * [10/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Meeting-Notes:-10-10)
