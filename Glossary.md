@@ -15,3 +15,15 @@ Emotional State
 
 Following
 > The ability to see someone else's most recent mood events.
+
+Follower
+> A user following the user's recent mood events.
+
+Friends
+> Any participant being followed by the application's user.
+
+Activity
+> An android view representing a particular page in an application (for ex: user's mood list, friend's mood list, map view etc.)
+
+Fragment
+> Part of an android view that can be used in multiple activities or as an overlay. For ex: Mood Events Map View, Navigation Bar etc.
