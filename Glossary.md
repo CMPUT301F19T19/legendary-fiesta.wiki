@@ -1,5 +1,5 @@
 User
-> The individual who has access to the functionalities of the application.
+> The individual who has access to the application.
 
 Participant
 > The individual who has created a profile in the application.
