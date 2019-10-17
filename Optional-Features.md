@@ -1,10 +1,12 @@
-Profile Pics
+# Optional Features
 
-Custom color choices
+- Profile Pics
 
-Filter by date
+- Custom color choices
 
-Filter by friend
+- Filter by date
 
-Custom pins on map
+- Filter by friend
+
+- Custom pins on map
 
