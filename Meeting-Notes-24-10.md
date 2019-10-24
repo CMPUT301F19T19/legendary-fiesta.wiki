@@ -11,7 +11,7 @@
 * Tom: Add Mood
 * Zixing: Setup FireBase with Mood and User documents. Login Page with user creation page. Parse token to MainActivity.
 * Andy: Fix crash after login. Add Mood.
-* Danish: List Activity
+* Danish: Fix UML. Implement List Activity
 * Lefan: General UI design
 * Than: CustomList, help Lefan with other UI elements. (Maybe can start with UI testing?)
 
