@@ -6,7 +6,7 @@
 * Lefan:
 * Than:
 
-## What we did this week:
+## What we are doing next week:
 
 * Tom: Add Mood
 * Zixing: Setup FireBase with Mood and User documents. Login Page with user creation page. Parse token to MainActivity.
