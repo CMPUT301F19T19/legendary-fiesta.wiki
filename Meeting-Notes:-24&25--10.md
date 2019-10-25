@@ -8,9 +8,9 @@
 
 ## What we are doing next week:
 
-* Tom: Add Mood
+* Tom: Add and View/Edit Mood
 * Zixing: Setup FireBase with Mood and User documents. Login Page with user creation page. Parse token to MainActivity. FireBase Helper.
-* Andy: Fix crash after login. Add Mood.
+* Andy: Fix crash after login. Add and View/Edit Mood.
 * Danish: Fix UML. Implement List Activity
 * Lefan: General UI design
 * Than: CustomList, help Lefan with other UI elements. (Maybe can start with UI testing?)
