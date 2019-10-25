@@ -3,7 +3,7 @@
 * Zixing: CI and Login Authentication. Reviewing others PR. Created automated Javadoc
 * Andy: Navigation bar and created 5 fragments. Created sample for parsing Firebase user information to MainActivity.
 * Danish:
-* Lefan:
+* Lefan: Basic UI (Icons and Spinners)
 * Than:
 
 ## What we are doing next week:
