@@ -1,1 +1,1 @@
-![301 UML](https://github.com/CMPUT301F19T19/legendary-fiesta/raw/master/doc/301ProjectUML.png)
+![301 UML](https://github.com/CMPUT301F19T19/legendary-fiesta/raw/master/doc/301ProjectUMLUpdated.png)
