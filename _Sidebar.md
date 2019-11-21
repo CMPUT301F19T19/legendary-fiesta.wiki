@@ -22,3 +22,4 @@
  * [24&25/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Meeting-Notes:-24&25--10)
  * [31/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Meeting-31-10)
  * [07/11](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Meeting-Notes-11-07)
+ * [11/21](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Meeting-11-21:)
