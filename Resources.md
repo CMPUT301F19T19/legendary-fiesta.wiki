@@ -13,5 +13,8 @@ Resources for development/research/anything useful are linked here:
 
 **StackOverflow Links:**
 
+**Third-Party Libraries**
+* [Third-Party Libraries Licenses](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/ThirdPartyNotices.md)
+
 **Assets:**
 *  Mood icons taken from https://logomakr.com/ under permission.
