@@ -17,7 +17,9 @@ Resources for development/research/anything useful are linked here:
 
 **StackOverflow Links:**
 * Answered by jeet.chanchawat on May 22, 2012
-Link: [Bitmap Image Resizing](https://stackoverflow.com/questions/4837715/how-to-resize-a-bitmap-in-android)
+(Link: [Bitmap Image Resizing](https://stackoverflow.com/questions/4837715/how-to-resize-a-bitmap-in-android))
+* Answered by Hiren Patel on July 25, 2015
+(Link: [InfoWindowAdapter for Google Map Marker](https://stackoverflow.com/a/31629308))
 
 **Third-Party Libraries**
 * [Third-Party Libraries Licenses](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/ThirdPartyNotices.md)
