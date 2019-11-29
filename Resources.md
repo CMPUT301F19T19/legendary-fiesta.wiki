@@ -23,6 +23,7 @@ Resources for development/research/anything useful are linked here:
 
 **Third-Party Libraries**
 * [Third-Party Libraries Licenses](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/ThirdPartyNotices.md)
+* UML generated and edited with SimpleUML. [Plugin Link](https://plugins.jetbrains.com/plugin/243-simpleuml)
 
 **Assets:**
 *  Mood icons taken from https://logomakr.com/ under permission.
