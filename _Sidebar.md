@@ -15,6 +15,8 @@
 [JavaDoc](https://cmput301f19t19.github.io/javadoc/index.html)
 
 [Optional Features](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Optional-Features)
+
+[Third Party Licenses](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/ThirdPartyNotices.md)
 #### Meeting Notes
  * [03/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/MeetingNotes:-03-10)
  * [10/10](https://github.com/CMPUT301F19T19/legendary-fiesta/wiki/Meeting-Notes:-10-10)
