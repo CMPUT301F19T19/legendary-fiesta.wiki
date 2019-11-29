@@ -1,5 +1,5 @@
-## Modal Classes
-![Modal Classes](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/doc/AdditionalUMLs/ModalClasses.bmp)
+## Model Classes
+![Model Classes](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/doc/AdditionalUMLs/ModalClasses.bmp)
 
 ## FireBase Helper Class
 ![FireBase Helper](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/doc/AdditionalUMLs/FirebaseHelper.bmp)
