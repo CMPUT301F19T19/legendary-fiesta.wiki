@@ -10,8 +10,14 @@ Resources for development/research/anything useful are linked here:
 - https://binfalse.de/2015/10/05/javadoc-cheats-sheet/ (javadoc cheat sheet)
 - https://firebase.google.com/docs/firestore (Firestore Docs)
 - https://developers.google.com/maps/documentation/android-sdk/intro (Google Maps SDK docs)
+- https://developers.google.com/android/reference/com/google/android/gms/maps/model/Marker (Google Map Markers API)
+- https://developers.google.com/android/reference/com/google/android/gms/maps/model/MarkerOptions (Google Map Marker Options)
+- https://developers.google.com/android/reference/com/google/android/gms/maps/model/BitmapDescriptor (Marker Bitmap Descriptor)
+- https://developers.google.com/android/reference/com/google/android/gms/maps/model/BitmapDescriptorFactory (Marker Bitmap Descriptor Factory)
 
 **StackOverflow Links:**
+* Answered by jeet.chanchawat on May 22, 2012
+Link: [Bitmap Image Resizing](https://stackoverflow.com/questions/4837715/how-to-resize-a-bitmap-in-android)
 
 **Third-Party Libraries**
 * [Third-Party Libraries Licenses](https://github.com/CMPUT301F19T19/legendary-fiesta/blob/master/ThirdPartyNotices.md)
