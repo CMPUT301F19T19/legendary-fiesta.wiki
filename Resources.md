@@ -1,5 +1,4 @@
-
-Helpful resources for development/research/anything useful are linked here:
+Resources for development/research/anything useful are linked here:
 
 **Competitors:**
 - https://moodistory.com/ (real nice UI)
@@ -13,3 +12,6 @@ Helpful resources for development/research/anything useful are linked here:
 - https://developers.google.com/maps/documentation/android-sdk/intro (Google Maps SDK docs)
 
 **StackOverflow Links:**
+
+**Assets:**
+Mood icons taken from https://logomakr.com/ under permission.
