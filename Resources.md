@@ -14,4 +14,4 @@ Resources for development/research/anything useful are linked here:
 **StackOverflow Links:**
 
 **Assets:**
-Mood icons taken from https://logomakr.com/ under permission.
+*  Mood icons taken from https://logomakr.com/ under permission.
